@@ -1,0 +1,22 @@
+.founder-page{background:#f7f7f8;color:#202026;min-height:100vh;font-family:var(--font-red-arabic),sans-serif;line-height:1.9}
+.founder-wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+.founder-nav{display:flex;justify-content:space-between;gap:20px;padding-block:24px}
+.founder-page a{color:inherit;text-underline-offset:5px}
+.founder-page a:focus-visible{outline:2px solid #cf2028;outline-offset:5px}
+.founder-hero{background:#17171c;color:#fafafa;padding:80px 0;border-bottom:5px solid #cf2028}
+.founder-hero h1{font-size:clamp(42px,7vw,82px);line-height:1.2;margin:0 0 20px}
+.founder-handle{color:#ff9299;font-size:20px;text-align:right;margin:0 0 24px}
+.founder-hero p:not(.founder-handle){max-width:720px;font-size:18px}
+.founder-links{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:26px}
+.founder-section{padding-block:48px;border-bottom:1px solid #d8d8df}
+.founder-section h2{font-size:28px;margin:0 0 24px}
+.founder-section>p{max-width:76ch}
+.founder-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px}
+.founder-grid article{min-width:0}
+.founder-grid h3{margin:0 0 8px;font-size:20px}
+.founder-grid p{margin:0 0 10px}
+.founder-stack{color:#63636d;font-size:14px;text-align:right;overflow-wrap:anywhere}
+.founder-skills{display:flex;flex-wrap:wrap;gap:10px 22px;list-style:none;padding:0}
+.founder-skills li{border-bottom:2px solid #cf2028;padding:5px 0}
+.founder-page footer{padding-block:32px}
+@media(max-width:600px){.founder-grid{grid-template-columns:1fr}.founder-hero{padding-block:48px}.founder-hero p:not(.founder-handle){font-size:16px}.founder-section{padding-block:34px}}

@@ -1,0 +1,356 @@
+.plan-cards.plan-cards-enterprise {
+  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.plan-card {
+  padding: 28px;
+}
+.plan-card h3 {
+  font-size: 23px;
+}
+.plan-card li {
+  font-size: 12px;
+  padding-block: 10px;
+}
+.plan-period {
+  display: block;
+  font-size: 11px;
+  color: #62626c;
+  margin: 8px 0 14px;
+}
+.plan-amount {
+  gap: 10px;
+}
+.plan-enterprise .plan-period {
+  color: #b5b5bf;
+}
+.plan-enterprise {
+  grid-column: auto;
+}
+.plan-card header p {
+  min-height: 64px;
+}
+.plan-card .plan-amount > strong {
+  font-size: 36px;
+}
+.plan-card .plan-alternative {
+  min-height: 48px;
+}
+.red-home .mobile-nav {
+  background: #111115;
+  color: #fff;
+  border-color: #34343c;
+}
+.red-home .mobile-nav a {
+  border-color: #34343c;
+  color: #fff;
+}
+.red-home .mobile-nav a:hover {
+  color: #ff949a;
+}
+.red-home .mobile-nav {
+  max-height: calc(100svh - 76px);
+  overflow: auto;
+}
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 20px;
+  z-index: 100;
+  background: white;
+  color: #15151a;
+  padding: 12px 20px;
+}
+.skip-link:focus {
+  top: 12px;
+}
+.frappe-products {
+  padding-block: 80px;
+}
+.frappe-products h2 {
+  font-size: clamp(28px, 4vw, 42px);
+  margin: 0 0 18px;
+}
+.frappe-products > p {
+  max-width: 760px;
+  color: #62626c;
+  line-height: 1.9;
+}
+.frappe-product-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 32px;
+  margin-top: 35px;
+}
+.frappe-product-list a {
+  padding: 24px 0;
+  border-top: 1px solid #dddde2;
+  display: block;
+}
+.frappe-product-list strong {
+  display: block;
+  font-size: 21px;
+}
+.frappe-product-list p {
+  font-size: 14px;
+  color: #62626c;
+  line-height: 1.9;
+}
+.frappe-product-list small {
+  color: #b21f1a;
+}
+.frappe-products .product-scope {
+  font-size: 12px;
+  padding: 18px 0;
+  border-top: 1px solid #dddde2;
+}
+.support-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  padding-block: 70px;
+  border-top: 1px solid #dddde2;
+}
+.support-features h2 {
+  font-size: 32px;
+}
+.support-features li {
+  margin-bottom: 12px;
+}
+.support-features a {
+  color: #b21f1a;
+  text-decoration: underline;
+}
+.plan-help {
+  color: #555;
+  border-color: #888;
+}
+.plan-excluded,
+.plan-excluded small {
+  color: #68686e;
+}
+@media (min-width: 1600px) {
+  .plans-section > .page-width {
+    width: min(1500px, calc(100% - 72px));
+  }
+  .plan-cards.plan-cards-enterprise {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+@media (max-width: 1000px) {
+  .plan-cards.plan-cards-enterprise,
+  .frappe-product-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 720px) {
+  .plan-cards.plan-cards-enterprise,
+  .frappe-product-list,
+  .support-features {
+    grid-template-columns: 1fr;
+  }
+  .plan-card header p {
+    min-height: auto;
+  }
+  .plan-card .plan-amount > strong {
+    font-size: 36px;
+  }
+  .plan-enterprise {
+    grid-column: auto;
+  }
+  .frappe-products {
+    padding-block: 55px;
+  }
+}
+.intl-section {
+  padding-block: 65px;
+}
+.intl-section h2 {
+  font-size: clamp(28px, 3.6vw, 42px);
+  line-height: 1.35;
+  margin: 0 0 20px;
+}
+.intl-section > p,
+.intl-section .page-width > p {
+  max-width: 850px;
+  line-height: 1.9;
+  color: #55555e;
+}
+.intl-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.intl-tabs button {
+  background: white;
+  border: 1px solid #d0d0d8;
+  padding: 10px 16px;
+  color: #202027;
+}
+.intl-tabs button[aria-selected="true"] {
+  background: #17171c;
+  color: white;
+}
+.intl-module {
+  padding: 35px 0;
+  border-bottom: 1px solid #ddd;
+  min-height: 160px;
+}
+.intl-module h3 {
+  font-size: 24px;
+}
+.intl-module p {
+  font-size: 17px;
+  line-height: 1.9;
+}
+.intl-module a {
+  color: #b21f1a;
+}
+.intl-version {
+  background: #18181e;
+  color: white;
+}
+.intl-version .page-width > p {
+  color: #bfbfc9;
+}
+.intl-industries {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 35px;
+}
+.intl-industries span {
+  padding: 18px 0;
+  border-bottom: 1px solid #ddd;
+}
+.intl-country {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.intl-country img {
+  width: 50px;
+  height: auto;
+}
+.intl-country h2 {
+  font-size: 30px;
+}
+.intl-billing-note {
+  font-size: 13px;
+  color: #62626e;
+  max-width: 850px;
+  line-height: 1.9;
+  margin-bottom: 28px;
+}
+.intl-demo {
+  padding-left: 24px;
+  line-height: 2.4;
+}
+.intl-faq {
+  border-bottom: 1px solid #ddd;
+  padding: 18px 0;
+}
+.intl-faq summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.intl-faq p {
+  line-height: 1.9;
+  color: #555;
+}
+.intl-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  justify-content: space-between;
+  padding-block: 35px;
+  font-size: 13px;
+}
+.intl-footer a {
+  color: #b21f1a;
+}
+.intl-section .training-list {
+  grid-template-columns: repeat(3, 1fr);
+}
+@media (max-width: 720px) {
+  .intl-section {
+    padding-block: 45px;
+  }
+  .intl-industries,
+  .intl-section .training-list {
+    grid-template-columns: 1fr;
+  }
+  .intl-tabs button {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+  .intl-country h2 {
+    font-size: 24px;
+  }
+}
+.red-home .trust-slots span,
+.red-home .tab-list button > span,
+.red-home .media-browser-top b,
+.red-home .video-placeholder small,
+.red-home .industry-list button > span,
+.red-home .system-compare b,
+.red-home .security-marks p,
+.red-home .plan-card:not(.plan-enterprise) header > span,
+.red-home .plan-card:not(.plan-enterprise) .plan-alternative,
+.red-home .addons-grid .plan-alternative,
+.red-home .addon-title > span {
+  color: #62626c;
+}
+.red-home .plan-professional header > span {
+  color: #a51920;
+}
+.red-home .footer-bottom p,
+.red-home .footer-bottom span {
+  color: #a1a5ad;
+}
+.red-home button.plan-help {
+  padding: 0;
+  background: transparent;
+  font: 500 9px sans-serif;
+  color: #555;
+  border-radius: 50% !important;
+  min-height: 14px;
+}
+.nav-search-panel[dir="ltr"] {
+  text-align: left;
+}
+.red-home .footer-pending {
+  color: #a1a5ad;
+  font-size: 12px;
+}
+.red-home .hero-wordmark-svg {
+  width: min(95vw, 1400px);
+  height: auto;
+  letter-spacing: normal;
+}
+.red-home .tab-list button[aria-selected=true]>span{color:#dddde5}
+.partner-section{padding-block:48px 56px;border-bottom:1px solid var(--line,#dedede)}
+.partner-section h2{margin:0 0 30px;text-align:center;font-size:22px;font-weight:500}
+.partner-logo-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px;align-items:center}
+.partner-logo{display:flex;align-items:center;justify-content:center;min-height:130px}
+.partner-logo img{width:100%;max-width:220px;height:120px;object-fit:contain;filter:grayscale(1);opacity:.85}
+.partner-logo-aseel-al-teeb img{max-width:270px}
+@media(max-width:720px){.partner-logo-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.partner-logo img{height:105px}.partner-section{padding-block:36px 44px}}
+.plan-scroll-hint{display:none;color:#62626c;font-size:12px;margin-bottom:16px}
+.plans-section > .page-width{width:min(1480px,calc(100% - 64px))}
+.plan-cards.plan-cards-enterprise{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.plan-cards .plan-card{padding:26px 20px;display:flex;flex-direction:column}
+.plan-cards .plan-card header{min-height:150px}
+.plan-cards .plan-card h3{font-size:22px}
+.plan-cards .plan-card header p{min-height:70px}
+.plan-cards .plan-card li{font-size:12px;min-height:55px;line-height:1.8}
+.plan-cards .plan-card .plan-amount{margin-top:0}
+.plan-cards .plan-card .annual-saving{min-height:42px}
+.plan-enterprise{margin-top:28px;padding:32px;display:grid;grid-template-columns:1fr 1.4fr;gap:12px 40px}
+.plan-enterprise header,.plan-enterprise .enterprise-quote,.plan-enterprise .plan-alternative,.plan-enterprise .annual-saving,.plan-enterprise .plan-select{grid-column:1}
+.plan-enterprise ul{grid-column:2;grid-row:1 / span 6;margin:0;padding-top:0;display:grid;grid-template-columns:1fr 1fr;gap:0 20px;border-top:0}
+.plan-enterprise .enterprise-note{grid-column:1/-1}
+.system-compare a .comparison-logo{width:100%;height:50px;max-width:145px;object-fit:contain;filter:grayscale(1);opacity:.85;margin-block:14px}
+.system-compare a .comparison-logo-netsuite{filter:grayscale(1) brightness(.35)}
+@media(max-width:1100px){.plan-scroll-hint{display:block}.plan-cards.plan-cards-enterprise{grid-template-columns:repeat(4,260px);overflow-x:auto;gap:18px;padding-bottom:18px;scroll-snap-type:x proximity;overscroll-behavior-x:contain}.plan-cards .plan-card{scroll-snap-align:start}}
+@media(max-width:720px){.plans-section>.page-width{width:calc(100% - 30px)}.plan-enterprise{display:block;padding:26px 22px}.plan-enterprise ul{display:block;margin-top:24px;padding-top:24px;border-top:1px solid #ffffff30}}
+

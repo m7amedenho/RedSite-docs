@@ -1,0 +1,23 @@
+.nav-search{position:relative}.nav-search .blog-search-open{position:static;display:flex;align-items:center;gap:12px;border-radius:0;min-height:40px;padding:8px 14px;font:inherit;font-size:13px;background:transparent;color:inherit;cursor:pointer}.search-chevron{width:6px;height:6px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg);margin-bottom:3px;transition:transform .2s}.blog-search-open[aria-expanded=true] .search-chevron{transform:rotate(225deg);margin-bottom:-3px}.nav-search-panel{position:absolute;top:calc(100% + 14px);left:0;width:min(460px,calc(100vw - 32px));padding:22px;border:1px solid #dddde4;border-top:3px solid #cf2028;background:#fff;color:#17171c;box-shadow:0 18px 45px #0003;z-index:100;font-family:var(--font-red-arabic),sans-serif;text-align:right;line-height:1.7;animation:search-dropdown-enter .18s ease-out}.nav-search-panel[hidden]{display:none}.nav-search-panel .search-dialog-head h2{font-size:19px;margin:0}.nav-search-panel .search-dialog-head{margin-bottom:16px}.nav-search-panel button{cursor:pointer;color:#17171c;font:inherit;font-size:12px}.nav-search-panel label{display:block;font-size:12px;color:#72727c}.nav-search-panel input{display:block;width:100%;background:#f6f6f8;color:#17171c;border:1px solid #d6d6df;padding:12px;margin-top:10px;font:inherit;font-size:15px;border-radius:0}.nav-search-panel>p{font-size:12px;color:#72727c;margin:12px 0}.nav-search-panel .global-search-results{max-height:min(410px,55vh);overflow-y:auto;overscroll-behavior:contain}.nav-search-panel .global-search-results a{color:#17171c;text-decoration:none;padding:14px 6px}.nav-search-panel .global-search-results a:hover{background:#faf3f4}.nav-search-panel .global-search-results strong{font-size:15px;line-height:1.7}.nav-search-panel .global-search-results span{font-size:12px}.search-suggestions{display:flex;flex-wrap:wrap;gap:8px;padding-top:8px}.search-suggestions>span{width:100%;color:#777;font-size:12px}.search-suggestions button{border:1px solid #e1e1e8;background:#f7f7f9;padding:6px 12px}.nav-search :focus-visible{outline:2px solid #cf2028;outline-offset:3px}@keyframes search-dropdown-enter{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:1100px){.site-nav .nav-search .blog-search-open{position:static;background:transparent;color:inherit}.site-nav .nav-search-panel{left:-100px}}
+@media(max-width:720px){.site-nav .nav-search-panel{left:-115px;width:calc(100vw - 32px);padding:18px}.nav-search .blog-search-open{padding:8px 10px}.nav-search-panel{padding:18px}.nav-search .blog-search-open kbd{display:none}}
+@media(prefers-reduced-motion:reduce){.nav-search-panel{animation:none}.search-chevron{transition:none}}
+.nav-search{width:320px;flex-shrink:0}
+.nav-search-field{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 14px;border:1px solid #d6d6df;background:#f6f6f8;color:#17171c;transition:border-color .15s}
+.nav-search-field:focus-within{border-color:#cf2028}
+.nav-search-field input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:inherit;font:inherit;font-size:14px;padding:12px 0;border-radius:0}
+.nav-search-field input::placeholder{color:#62626d;opacity:1}
+.nav-search-field kbd{flex-shrink:0;font-size:10px;color:#62626d;direction:ltr;white-space:nowrap}
+.site-nav .nav-search-field{background:#ffffff0d;border-color:#ffffff40;color:#fff}
+.site-nav .nav-search-field input::placeholder,.site-nav .nav-search-field kbd{color:#d1d1d8}
+.site-nav .nav-search-field:focus-within{border-color:#f34b54;background:#ffffff12}
+@media(max-width:1300px) and (min-width:721px){.site-nav .nav-search{width:270px}.nav-search-field kbd{display:none}}
+@media(max-width:720px){
+  .site-nav .nav-inner{height:auto;min-height:76px;flex-wrap:wrap;gap:12px;padding-block:16px}
+  .site-nav .nav-actions{display:contents}
+  .site-nav .language-menu{margin-inline-start:auto}
+  .site-nav .nav-search{order:5;width:100%}
+  .nav-search-field{min-height:48px}
+  .blog-nav .nav-search{width:100%;order:2}
+  .nav-search-field kbd{display:none}
+}

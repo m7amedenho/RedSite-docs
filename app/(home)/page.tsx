@@ -1,16 +1,13 @@
-import Link from 'next/link';
+import type { Metadata } from 'next';
+import HomePageClient from './home-page-client';
+import { markets } from './_data/markets';
+
+export const metadata: Metadata = {
+  title: 'REDERP | نظام تخطيط موارد المؤسسات من Red Technology',
+  description:
+    'نظام RedERP متكامل لإدارة الحسابات والمخزون والمبيعات والتصنيع من منصة واحدة، مدعوم بخبرة Red Technology.',
+};
 
 export default function HomePage() {
-  return (
-    <div className="flex flex-col justify-center text-center flex-1">
-      <h1 className="text-2xl font-bold mb-4">Hello World</h1>
-      <p>
-        You can open{' '}
-        <Link href="/docs" className="font-medium underline">
-          /docs
-        </Link>{' '}
-        and see the documentation.
-      </p>
-    </div>
-  );
+  return <HomePageClient market={markets.eg} />;
 }

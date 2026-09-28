@@ -1,0 +1,2 @@
+import { redirect } from 'next/navigation';
+export default function ComparisonsPage() { redirect('/blog/rederp-vs-odoo'); }
