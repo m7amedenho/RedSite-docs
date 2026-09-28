@@ -1,0 +1,26 @@
+.red-help-menu{position:relative;font-family:inherit;flex:none}
+.red-help-menu>button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 0;background:transparent;border:0;color:inherit;font:inherit;font-size:13px;font-weight:500;cursor:pointer;white-space:nowrap}
+.red-help-menu>button svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5;transition:transform .2s}
+.red-help-menu>button[aria-expanded=true] svg{transform:rotate(180deg)}
+.red-help-options{position:absolute;inset-inline-end:0;top:calc(100% + 8px);width:230px;padding:8px;background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:0 14px 35px #0002;z-index:125;text-align:start}
+.red-help-options[hidden]{display:none}
+.home-shell .red-help-options a{display:block;padding:11px 12px;color:var(--ink);font-size:13px;line-height:1.6;text-decoration:none}
+.home-shell .red-help-options a:hover{background:#b21f1a0a;color:var(--red)}
+.home-shell .blog-shell .blog-nav:has(>.red-help-menu){grid-template-columns:auto auto minmax(140px,1fr) auto auto;gap:18px}
+.policy-page{width:min(840px,calc(100% - 40px));margin:0 auto;padding:64px 0 80px;font-family:inherit;line-height:1.95}
+.policy-page>header{padding-bottom:28px;margin-bottom:32px;border-bottom:1px solid var(--line)}
+.policy-page h1{font-size:clamp(30px,5vw,46px);line-height:1.4;margin:18px 0;font-weight:500}
+.policy-page h2{font-size:23px;font-weight:500;margin:0 0 16px;color:var(--ink)}
+.policy-page p,.policy-page li{font-size:16px;color:var(--muted-ink)}
+.policy-page section{margin-block:36px}
+.policy-page li{margin-block:12px}
+.policy-page ul,.policy-page ol{padding-inline-start:24px}
+.policy-page .policy-note{padding:16px 20px;border-inline-start:3px solid var(--red);background:#b21f1a06}
+.policy-links,.policy-contact{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:28px}
+.blog-policy-links{display:flex;flex-wrap:wrap;gap:12px 28px;padding-block:24px;border-top:1px solid var(--line);font-size:13px;color:var(--muted-ink)}
+.blog-policy-links>nav{display:flex;flex-wrap:wrap;gap:12px 28px}
+.policy-page a{color:var(--red);text-decoration:underline;text-underline-offset:5px}
+.policy-contact a{padding:12px 18px;border:1px solid var(--line);text-decoration:none}
+@media(max-width:1100px) and (min-width:721px){.home-shell .blog-shell .blog-nav:has(>.red-help-menu){grid-template-columns:1fr auto auto auto}.home-shell .blog-shell .blog-nav>nav{grid-column:1/-1}}
+@media(max-width:720px){.home-shell .blog-shell .blog-nav:has(>.red-help-menu){grid-template-columns:minmax(0,1fr) 44px auto}.home-shell .blog-shell .blog-nav>.red-help-menu{grid-row:3;grid-column:1/-1}.home-shell .blog-shell .blog-nav>.red-help-menu .red-help-options{inset-inline-start:0;inset-inline-end:auto}.mobile-nav .red-help-options{position:static;width:100%;box-shadow:none;margin-bottom:12px}.policy-page{padding-block:36px}.policy-page h2{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.red-help-menu>button svg{transition:none}}

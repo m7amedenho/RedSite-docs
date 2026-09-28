@@ -15,6 +15,7 @@ export function articleMetadata(slug: string, language: BlogLanguage): Metadata 
   return {
     title: `${post.title} | ${t("مجلة RedERP")}`,
     description: post.excerpt,
+    keywords: post.slug === "lahza-app" ? post.tags : [...post.tags, "RedERP", "ERPNext"],
     authors: [{ name: founder.name, url: founder.url }],
     alternates: blogAlternates(language, post.slug),
     openGraph: {
@@ -74,6 +75,8 @@ export function BlogArticle({slug,language}: {slug: string; language: BlogLangua
               mainEntityOfPage: url,
               inLanguage: language,
               articleSection: post.category,
+              keywords: post.tags.join(", "),
+              about: post.tags.map((name) => ({ "@type": "Thing", name })),
             },
             {
               "@context": "https://schema.org",
@@ -122,7 +125,7 @@ export function BlogArticle({slug,language}: {slug: string; language: BlogLangua
           </div>
         </header>
         <Image
-          className="article-cover"
+          className={post.slug === "lahza-app" ? "article-cover article-cover-lahza" : "article-cover"}
           src={post.image}
           alt={post.imageAlt}
           width={1200}
@@ -215,9 +218,7 @@ export function BlogArticle({slug,language}: {slug: string; language: BlogLangua
               ))}
             </div>
             <aside className="article-cta">
-              <h2>{t("حوّل المعرفة إلى تجربة عملية.")}</h2>
-              <p>{t("استشارة مجانية، وعرض للنظام على سيناريو قريب من نشاط شركتك قبل الالتزام.")}</p>
-              <Link href={language === "ar" ? "/eg#contact" : `/eg/${language}#contact`}>{t("احجز استشارة مجانية")}</Link>
+              {post.slug === "lahza-app" ? <><h2>{t("تابع جديد لحظة.")}</h2><p>{t("Coming soon على Google Play وApp Store. سننشر روابط التحميل الرسمية عند توفرها.")}</p><Link href={language === "ar" ? "/#applications" : `/eg/${language}#applications`}>{t("استكشف تطبيقات RED")}</Link></> : <><h2>{t("حوّل المعرفة إلى تجربة عملية.")}</h2><p>{t("استشارة مجانية، وعرض للنظام على سيناريو قريب من نشاط شركتك قبل الالتزام.")}</p><Link href={language === "ar" ? "/eg#contact" : `/eg/${language}#contact`}>{t("احجز استشارة مجانية")}</Link></>}
             </aside>
           </div>
         </div>

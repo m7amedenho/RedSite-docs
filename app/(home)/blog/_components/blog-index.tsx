@@ -13,6 +13,7 @@ export type Summary = {
   image: string;
   imageAlt: string;
   minutes: number;
+  publishedAt: string;
 };
 export function BlogIndex({
   articles,
@@ -39,7 +40,7 @@ export function BlogIndex({
   const ordered =
     sort === "title"
       ? [...filtered].sort((a, b) => a.title.localeCompare(b.title, language))
-      : filtered;
+      : [...filtered].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
   const pages = Math.max(1, Math.ceil(ordered.length / 9));
   const current = Math.min(page, pages);
   return (
@@ -110,7 +111,7 @@ export function BlogIndex({
               <p>{post.excerpt}</p>
               <footer>
                 <span>{post.minutes} {t("دقائق قراءة")}</span>
-                <time dateTime="2026-09-28">{blogDate("2026-09-28", language)}</time>
+                <time dateTime={post.publishedAt}>{blogDate(post.publishedAt, language)}</time>
               </footer>
             </div>
           </article>

@@ -11,8 +11,10 @@ export async function GET(_req: Request, { params }: RouteContext<'/og/docs/[...
   if (!page) notFound();
 
   return generateOGImage({
-    title: page.data.title,
-    description: page.data.description,
+    // The OG renderer's bundled font cannot shape the Arabic GSUB tables.
+    // Keep a branded Latin cover; page metadata/content remains Arabic.
+    title: /[\u0600-\u06ff]/.test(page.data.title) ? 'RedERP User Guide' : page.data.title,
+    description: /[\u0600-\u06ff]/.test(page.data.description ?? '') ? 'Accounting, inventory, sales and business operations.' : page.data.description,
     site: appName,
   });
 }

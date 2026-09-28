@@ -21,7 +21,6 @@ import {
 import { SiteFooter, SiteHeader } from "./_components/site-chrome";
 import {
   ModulesSection,
-  ValueSection,
   Version16Section,
 } from "./_components/product-sections";
 import {
@@ -42,6 +41,7 @@ import {
 } from "./_components/commercial-sections";
 import { LocalTrainingSection } from "./_components/local-training-section";
 import RedErpHero from "@/components/ui/hero-01";
+import { ApplicationsSection } from "./_components/applications-section";
 import { LocalMarketSection } from "./_components/local-market-section";
 import type { MarketConfig } from "./_data/markets";
 
@@ -139,7 +139,7 @@ export default function HomePageClient({
               description={t.sub}
             />
             <TrustStrip />
-            <ValueSection t={t} />
+            <ApplicationsSection />
             <ModulesSection
               t={t}
               language="ar"

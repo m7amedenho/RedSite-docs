@@ -7,6 +7,9 @@ export function blogAlternates(language: BlogLanguage, slug?: string) {
   return { canonical: blogPath(language, slug), languages: Object.fromEntries([...blogLanguages.map((locale) => [locale, blogPath(locale, slug)]), ["x-default", blogPath("ar", slug)]]) };
 }
 const rows = `
+تابع جديد لحظة.|Follow Lahza updates.|Suivez les actualités de Lahza.|Segui le novità di Lahza.|Neuigkeiten zu Lahza verfolgen.
+Coming soon على Google Play وApp Store. سننشر روابط التحميل الرسمية عند توفرها.|Coming soon to Google Play and the App Store. Official download links will be published when available.|Bientôt sur Google Play et l’App Store. Les liens officiels seront publiés dès leur disponibilité.|Presto su Google Play e App Store. Pubblicheremo i link ufficiali quando saranno disponibili.|Bald bei Google Play und im App Store. Offizielle Downloadlinks werden veröffentlicht, sobald sie verfügbar sind.
+استكشف تطبيقات RED|Explore RED applications|Découvrir les applications RED|Esplora le applicazioni RED|RED-Anwendungen entdecken
 مجلة RedERP|RedERP Journal|Le journal RedERP|Rivista RedERP|RedERP-Magazin
 الرئيسية|Home|Accueil|Home|Startseite
 المجلة|Journal|Journal|Rivista|Magazin

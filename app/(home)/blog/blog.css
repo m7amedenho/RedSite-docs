@@ -1,10 +1,10 @@
 .blog-shell {
-  --blog-red: #cf2028;
-  --blog-ink: #161619;
-  --blog-muted: #68686f;
-  background: #fff;
+  --blog-red: var(--red);
+  --blog-ink: var(--ink);
+  --blog-muted: var(--muted-ink);
+  background: var(--paper);
   color: var(--blog-ink);
-  font-family: var(--font-red-arabic), sans-serif;
+  font-family: inherit;
   line-height: 1.7;
   min-height: 100vh;
 }
@@ -505,7 +505,7 @@
 }
 .article-body th,
 .article-body td {
-  text-align: right;
+  text-align: start;
   padding: 16px;
   border-bottom: 1px solid #ddd;
   vertical-align: top;

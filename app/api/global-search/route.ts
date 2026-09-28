@@ -2,6 +2,7 @@ import { localizedPosts } from "@/lib/blog/localized-posts";
 import { blogPath, isBlogLanguage } from "@/lib/blog/i18n";
 import { normalizeSearch } from "@/lib/blog/types";
 import { source } from "@/lib/source";
+import { policies, policyLinks } from "@/lib/policies";
 export async function GET(request: Request) {
   const selected = new URL(request.url).searchParams.get("lang") ?? "ar";
   const language = isBlogLanguage(selected) ? selected : "ar";
@@ -23,6 +24,10 @@ export async function GET(request: Request) {
       })),
   );
   const index = [
+    ...policyLinks.map((link) => {
+      const policy = policies[link.href.slice(1)];
+      return { title: link.labels[["ar", "en", "fr", "it", "de"].indexOf(language)], description: policy.description, url: link.href, type: "السياسات والدعم", text: [...link.labels, ...policy.sections.flatMap((section) => [section.title, section.text ?? "", ...(section.items ?? [])])].join(" ") };
+    }),
     ...posts.map((post) => ({
       title: post.title,
       description: post.excerpt,

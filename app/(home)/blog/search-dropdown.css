@@ -21,3 +21,15 @@
   .blog-nav .nav-search{width:100%;order:2}
   .nav-search-field kbd{display:none}
 }
+.home-shell .nav-search{width:260px}
+.home-shell .nav-search .nav-search-field{min-height:40px;padding-inline:11px;gap:8px}
+.home-shell .nav-search .nav-search-field input{font-size:13px;padding-block:9px}
+.home-shell .nav-search .nav-search-panel{width:min(380px,calc(100vw - 32px));padding:16px;top:calc(100% + 10px)}
+.home-shell .nav-search-panel .search-dialog-head{margin-bottom:10px}
+.home-shell .nav-search-panel .search-dialog-head h2{font-size:16px}
+.home-shell .nav-search-panel input{font-size:16px;padding:9px;margin-top:8px}
+.home-shell .nav-search-panel .global-search-results{max-height:min(320px,50vh)}
+.home-shell .nav-search-panel .global-search-results a{padding:10px 6px}
+.home-shell .nav-search-panel .global-search-results strong{font-size:13px}
+.home-shell .nav-search-panel .global-search-results span{font-size:11px}
+@media(max-width:720px){.home-shell .nav-search{width:44px}}

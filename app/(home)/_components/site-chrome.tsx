@@ -1,5 +1,6 @@
 "use client";
 import { Localized } from "./localized";
+import { HelpMenu } from "./help-menu";
 import { useEffect, useRef } from "react";
 
 
@@ -84,6 +85,7 @@ export function SiteHeader({
           <Link href={`${home}#industries`}>{t.nav[1]}</Link>
           <Link href={`${home}#pricing`}>{t.nav[2]}</Link>
           <Link href="/blog">{t.blog}</Link>
+          <HelpMenu language={language} />
         </nav>
         <div className="nav-actions">
           <GlobalSearch marketCode={market.code} language={language} />
@@ -146,11 +148,12 @@ export function SiteHeader({
         </div>
       </div>
       <div className="mobile-nav-collapse" data-open={menuOpen} inert={!menuOpen}>
-        <nav className="mobile-nav page-width" onClick={() => { if (menuOpen) onMenuToggle(); }}>
+        <nav className="mobile-nav page-width" onClick={(event) => { if (menuOpen && (event.target as HTMLElement).closest("a")) onMenuToggle(); }}>
           <Link href={`${home}#platform`}>{t.nav[0]}</Link>
           <Link href={`${home}#industries`}>{t.nav[1]}</Link>
           <Link href={`${home}#pricing`}>{t.nav[2]}</Link>
           <Link href="/blog">{t.blog}</Link>
+          <HelpMenu language={language} />
           <div className="mobile-nav-quick"><UsageGuideLink /><Link className="button button-primary" href="#contact">{t.demo}</Link></div>
         </nav>
       </div>
@@ -188,14 +191,16 @@ export function SiteFooter({ t }: { t: NavCopy }) {
         <div className="footer-column">
           <h3>مركز المساعدة</h3>
           <Link href="/docs">دليل المستخدم</Link>
-          <span className="footer-pending">سياسة الخصوصية</span>
-          <span className="footer-pending">الشروط والأحكام</span>
-          <span className="footer-pending">اتفاقية مستوى الخدمة</span>
-          <span className="footer-pending">تذاكر الدعم</span>
+          <Link href="/privacy-policy">سياسة الخصوصية</Link>
+          <Link href="/terms-conditions">الشروط والأحكام</Link>
+          <Link href="/sla">اتفاقية مستوى الخدمة</Link>
+          <Link href="/support">تذاكر الدعم</Link>
         </div>
         <div className="footer-column">
           <h3>RedERP</h3>
           <Link href="#platform">حلول الأعمال</Link>
+          <Link href="/blog/redline-sales-representatives">برنامج المندوبين Redline</Link>
+          <Link href="/blog/lahza-app">تطبيق لحظة</Link>
           <Link href="#industries">القطاعات</Link>
           <Link href="#pricing">الأسعار</Link>
           <Link href="#version-16">إصدارات النظام</Link>

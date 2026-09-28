@@ -12,6 +12,7 @@ export function BlogLanding({language}: {language: BlogLanguage}) {
   const articles = posts.map(
     ({ sections, sources, comparison, publishedAt, ...post }) => ({
       ...post,
+      publishedAt,
       minutes: readingTime({
         ...post,
         sections,
@@ -66,6 +67,10 @@ export function BlogLanding({language}: {language: BlogLanguage}) {
       </section>
       <div className="blog-page-width">
         <BlogIndex language={language} articles={articles} categories={categories} />
+        <details className="blog-article-directory">
+          <summary>{t("كل المقالات")}</summary>
+          <ul>{posts.map((post) => <li key={post.slug}><Link href={blogPath(language, post.slug)}>{post.title}</Link></li>)}</ul>
+        </details>
         <aside className="blog-consultation">
           <div>
             <h2>{t("هل تحتاج خطة تناسب شركتك؟")}</h2>

@@ -14,7 +14,7 @@ export default function RedErpHero({ market, language, demo, explore, headline, 
     <HeroWordmark/>
     <div className="page-width hero-copy">
       <p className="hero-location">RedERP <span/> {market.name}</p>
-      <h1 id="hero-title">{arabic ? <>أعمالك مترابطة.<br/>قراراتك أوضح.</> : headline}</h1>
+      <h1 id="hero-title"><>كل أعمالك مترابطة.<br/>وكل خطوة تحت سيطرتك.</></h1>
       <p className="hero-description">{arabic ? 'الحسابات والمخزون والمبيعات والتصنيع، في منصة واحدة. مع RedERP تدير تفاصيل اليوم وتخطط لخطوتك القادمة بثقة.' : description}</p>
       <div className="hero-actions"><a className="button button-primary" href="#contact">{demo}</a><a className="button hero-explore" href="#platform">{explore}</a></div>
       <div className="hero-capabilities"><span>{arabic ? 'حسابات ومخزون' : 'Finance & inventory'}</span><span>{arabic ? 'مبيعات وتصنيع' : 'Sales & manufacturing'}</span><span>{arabic ? 'موارد بشرية' : 'People & payroll'}</span></div>

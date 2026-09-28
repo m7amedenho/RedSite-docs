@@ -3,8 +3,8 @@ import './home.css';
 import './redesign.css';
 import './polish.css';
 import './mobile-polish.css';
-import { founder } from '@/lib/founder';
-import { absoluteUrl, jsonLd } from '@/lib/site';
+import './applications.css';
+import './help.css';
 
 const ibmPlexArabic = IBM_Plex_Sans_Arabic({
   subsets: ['arabic'],
@@ -14,5 +14,5 @@ const ibmPlexArabic = IBM_Plex_Sans_Arabic({
 });
 
 export default function Layout({ children }: LayoutProps<'/'>) {
-  return <div className={`${ibmPlexArabic.variable} home-shell`}><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd({ "@context": "https://schema.org", "@type": "Organization", name: "Red Technology", url: absoluteUrl("/"), founder }) }} />{children}</div>;
+  return <div className={`${ibmPlexArabic.variable} home-shell`}>{children}</div>;
 }

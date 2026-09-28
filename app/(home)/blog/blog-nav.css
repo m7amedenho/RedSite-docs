@@ -1,0 +1,57 @@
+.home-shell .blog-shell .blog-nav{width:100%;max-width:1360px;display:grid;grid-template-columns:auto auto minmax(180px,1fr) auto;align-items:center;gap:24px;padding:18px 32px;background:#fff;color:#202027}
+.home-shell .blog-shell .blog-brand{gap:12px;white-space:nowrap;min-width:0}
+.home-shell .blog-shell .blog-brand img{width:42px;height:42px;object-fit:contain}
+.home-shell .blog-shell .blog-brand span{display:block;border:0;padding:0;font-size:15px;line-height:1.5}
+.home-shell .blog-shell .blog-nav>nav{display:flex;width:auto;order:0;align-items:center;justify-content:flex-start;gap:8px;white-space:nowrap}
+.home-shell .blog-shell .blog-nav>nav>a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;font-size:13px;border:0;border-radius:8px}
+.home-shell .blog-shell .blog-nav>nav>a:hover{color:#b91c26;background:#faf0f1}
+.home-shell .blog-shell .blog-nav .blog-home-link{border:1px solid #dedee5}
+.home-shell .blog-shell .blog-nav>.nav-search{width:100%;min-width:0;order:0}
+.home-shell .blog-shell .blog-nav .nav-search-field{border-radius:10px;min-height:44px}
+.home-shell .blog-shell .blog-language{margin:0;white-space:nowrap}
+.home-shell .blog-shell .blog-language>button{border:1px solid #dedee5;border-radius:10px;min-height:44px;padding:8px 12px;background:#fff;color:#202027;font-size:13px}
+.home-shell .blog-shell .blog-language-options{border-radius:12px;min-width:180px;box-shadow:0 14px 35px #17171c18;z-index:120}
+.home-shell .blog-shell .blog-language-options a{padding:10px 14px}
+@media(max-width:1100px) and (min-width:721px){
+ .home-shell .blog-shell .blog-nav{grid-template-columns:1fr auto auto;gap:16px}
+ .home-shell .blog-shell .blog-nav>nav{grid-row:2;grid-column:1/-1;justify-content:center;padding-top:8px;border-top:1px solid #eee}
+ .home-shell .blog-shell .blog-nav>.nav-search{width:260px}
+}
+@media(max-width:720px){
+ .home-shell .blog-shell .blog-nav{grid-template-columns:minmax(0,1fr) 44px auto;padding:14px 16px;gap:12px}
+ .home-shell .blog-shell .blog-nav>nav{grid-row:2;grid-column:1/-1;justify-content:space-between;gap:6px;padding-top:12px;border-top:1px solid #ececf0}
+ .home-shell .blog-shell .blog-nav>nav>a{font-size:12px;padding:8px 10px}
+ .home-shell .blog-shell .blog-nav>.nav-search{width:44px}
+ .home-shell .blog-shell .mobile-search-toggle{border:1px solid #dedee5!important;border-radius:10px;color:#202027;background:#f7f7f9}
+ .home-shell .blog-shell .blog-brand{gap:8px}
+ .home-shell .blog-shell .blog-brand img{width:34px;height:34px}
+ .home-shell .blog-shell .blog-brand span{font-size:12px;white-space:normal}
+ .home-shell .blog-shell .blog-language>button{padding:8px;font-size:12px;gap:6px}
+}
+@media(max-width:360px){.home-shell .blog-shell .blog-language>button>span:not([aria-hidden]){display:none}.home-shell .blog-shell .blog-nav{gap:8px}}
+
+/* The magazine shares the landing page's typography and dark RED navigation. */
+.home-shell .blog-shell .blog-nav{max-width:none;padding-inline:max(24px,calc((100vw - 1240px)/2));background:#080808;color:#f5f5f5;border-bottom-color:#ffffff18;font-family:inherit}
+.home-shell .blog-shell .blog-brand{font-weight:500}
+.home-shell .blog-shell .blog-brand img{width:44px;height:44px}
+.home-shell .blog-shell .blog-brand span{font-size:16px;font-weight:500}
+.home-shell .blog-shell .blog-nav>nav>a{font-size:14px;font-weight:500;color:inherit;transition:color .2s,background-color .2s}
+.home-shell .blog-shell .blog-nav>nav>a:hover{background:#ffffff08;color:#ff9299}
+.home-shell .blog-shell .blog-nav .blog-home-link{border-color:#ffffff30;border-radius:6px}
+.home-shell .blog-shell .blog-nav .nav-search-field{background:#ffffff0d;border-color:#ffffff40;color:#fff;border-radius:6px;font-family:inherit}
+.home-shell .blog-shell .blog-nav .nav-search-field input::placeholder,.home-shell .blog-shell .blog-nav .nav-search-field kbd{color:#d1d1d8}
+.home-shell .blog-shell .blog-nav .nav-search-field:focus-within{border-color:#f34b54}
+.home-shell .blog-shell .blog-language>button{background:#ffffff08;color:inherit;border-color:#ffffff30;border-radius:6px;font-family:inherit;font-weight:500}
+.home-shell .blog-shell .blog-language-options{background:var(--paper);color:var(--ink);border-color:var(--line);border-radius:8px}
+.home-shell .blog-shell .blog-nav>nav{border-top-color:#ffffff18}
+.home-shell .blog-shell .blog-nav .mobile-search-toggle{background:#ffffff0d;color:#fff;border-color:#ffffff40!important;border-radius:6px}
+@media(max-width:720px){
+ .home-shell .blog-shell .blog-nav{padding:14px 16px}
+ .home-shell .blog-shell .blog-brand img{width:34px;height:34px}
+ .home-shell .blog-shell .blog-brand span{font-size:13px}
+ .home-shell .blog-shell .blog-nav>nav>a{font-size:12px}
+}
+.home-shell .blog-shell .blog-nav .blog-home-link{border:0}
+.home-shell .blog-shell .blog-nav>.nav-search{width:min(260px,100%);justify-self:end}
+.home-shell .blog-shell .blog-nav .nav-search-field{min-height:40px}
+@media(max-width:720px){.home-shell .blog-shell .blog-nav>.nav-search{width:44px}}

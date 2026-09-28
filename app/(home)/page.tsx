@@ -3,9 +3,10 @@ import HomePageClient from './home-page-client';
 import { markets } from './_data/markets';
 
 export const metadata: Metadata = {
-  title: 'REDERP | نظام تخطيط موارد المؤسسات من Red Technology',
+  title: 'RedERP | برنامج حسابات وإدارة أعمال من ريد تك REDTCH',
   description:
-    'نظام RedERP متكامل لإدارة الحسابات والمخزون والمبيعات والتصنيع من منصة واحدة، مدعوم بخبرة Red Technology.',
+    'RedERP من ريد تك REDTCH: نظام ERP لإدارة الحسابات والمخزون والمبيعات والتصنيع، مع Redline للمندوبين. مبني على ERPNext؛ احجز استشارتك المجانية.',
+  alternates: { canonical: '/' },
 };
 
 export default function HomePage() {

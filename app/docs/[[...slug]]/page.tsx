@@ -54,9 +54,14 @@ export async function generateMetadata(props: PageProps<'/docs/[[...slug]]'>): P
   if (!page) notFound();
 
   return {
-    title: page.data.title,
+    title: page.url === "/docs" ? "دليل استخدام RedERP | ريد تك" : `${page.data.title} | دليل استخدام RedERP`,
     description: page.data.description,
+    robots: page.url === "/docs/test" ? { index: false, follow: true } : undefined,
+    alternates: { canonical: page.url },
     openGraph: {
+      title: `${page.data.title} | RedERP`,
+      description: page.data.description,
+      url: page.url,
       images: getPageImageUrl(page).url,
     },
   };
