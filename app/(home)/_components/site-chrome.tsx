@@ -26,7 +26,7 @@ type NavCopy = {
 };
 type LanguageItem = { code: Language; label: string };
 function UsageGuideLink() {
-  return <Link href="/docs" className="nav-guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v15M12 5C9 3 5 3 2 4v15c3-1 7-1 10 1 3-2 7-2 10-1V4c-3-1-7-1-10 1Z" /></svg><span>دليل الاستخدام</span></Link>;
+  return <Localized><Link href="/docs" className="nav-guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v15M12 5C9 3 5 3 2 4v15c3-1 7-1 10 1 3-2 7-2 10-1V4c-3-1-7-1-10 1Z" /></svg><span>دليل الاستخدام</span></Link></Localized>;
 }
 
 export function SiteHeader({
@@ -53,6 +53,26 @@ export function SiteHeader({
   onMenuToggle: () => void;
 }) {
   const languageMenu = useRef<HTMLDivElement>(null);
+  const mobileMenu = useRef<HTMLDivElement>(null);
+  const menuButton = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (!menuOpen) return;
+    function outside(event: PointerEvent) {
+      const target = event.target as Node;
+      if (!mobileMenu.current?.contains(target) && !menuButton.current?.contains(target)) onMenuToggle();
+    }
+    function escape(event: KeyboardEvent) {
+      if (event.key !== "Escape") return;
+      onMenuToggle();
+      menuButton.current?.focus();
+    }
+    document.addEventListener("pointerdown", outside, true);
+    document.addEventListener("keydown", escape);
+    return () => {
+      document.removeEventListener("pointerdown", outside, true);
+      document.removeEventListener("keydown", escape);
+    };
+  }, [menuOpen, onMenuToggle]);
   useEffect(() => {
     if (!languageOpen) return;
     function outside(event: PointerEvent) {
@@ -137,6 +157,7 @@ export function SiteHeader({
           </a>
           <button
             className="menu-toggle"
+            ref={menuButton}
             type="button"
             aria-label={menuOpen ? t.close : t.menu}
             aria-expanded={menuOpen}
@@ -147,7 +168,7 @@ export function SiteHeader({
           </button>
         </div>
       </div>
-      <div className="mobile-nav-collapse" data-open={menuOpen} inert={!menuOpen}>
+      <div ref={mobileMenu} className="mobile-nav-collapse" data-open={menuOpen} inert={!menuOpen}>
         <nav className="mobile-nav page-width" onClick={(event) => { if (menuOpen && (event.target as HTMLElement).closest("a")) onMenuToggle(); }}>
           <Link href={`${home}#platform`}>{t.nav[0]}</Link>
           <Link href={`${home}#industries`}>{t.nav[1]}</Link>

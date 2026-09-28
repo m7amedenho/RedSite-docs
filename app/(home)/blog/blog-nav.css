@@ -55,3 +55,17 @@
 .home-shell .blog-shell .blog-nav>.nav-search{width:min(260px,100%);justify-self:end}
 .home-shell .blog-shell .blog-nav .nav-search-field{min-height:40px}
 @media(max-width:720px){.home-shell .blog-shell .blog-nav>.nav-search{width:44px}}
+
+@media(max-width:720px){
+ .home-shell .blog-shell .blog-nav,
+ .home-shell .blog-shell .blog-nav:has(>.red-help-menu){grid-template-columns:minmax(0,1fr) 44px 64px;gap:10px}
+ .home-shell .blog-shell .blog-brand{grid-row:1;grid-column:1}
+ .home-shell .blog-shell .blog-nav>.nav-search{grid-row:1;grid-column:2}
+ .home-shell .blog-shell .blog-language{grid-row:1;grid-column:3;justify-self:end;width:64px;min-width:0}
+ .home-shell .blog-shell .blog-language>button{width:64px;height:44px;min-height:44px;padding:0 8px;gap:8px;justify-content:center;line-height:1}
+ .home-shell .blog-shell .blog-language>button>span:not([aria-hidden]){display:block;position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .home-shell .blog-shell .blog-language>button>span[aria-hidden]{font-size:16px;flex:none}
+ .home-shell .blog-shell .blog-language>button img{width:24px;height:16px;flex:none}
+ .home-shell .blog-shell .blog-language-options{width:200px;min-width:0;max-width:calc(100vw - 32px);inset-inline-end:0;top:calc(100% + 8px);text-align:start}
+ .home-shell .blog-shell .blog-language-options a{min-height:44px;gap:12px;font-size:13px;white-space:nowrap}
+}

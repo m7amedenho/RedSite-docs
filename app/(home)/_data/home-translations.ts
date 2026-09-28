@@ -384,7 +384,7 @@ RedERP يعمل مع أدواتك، وليس بعيدا عنها|RedERP works wi
 البريد الرسمي على|Business email on|E-mail professionnel sur|E-mail aziendale su|Geschäftliche E-Mail auf
 . لا تتضمن الباقات شراء نطاق خاص بالشركة، وسعة البريد منفصلة عن تخزين قاعدة البيانات.|. Plans do not include purchasing a private domain; email capacity is separate from database storage.|. Aucun achat de domaine privé inclus ; le stockage e-mail est séparé de la base de données.|. Nessun acquisto di dominio privato incluso; lo spazio e-mail è separato dal database.|. Keine eigene Domain enthalten; E-Mail-Speicher ist vom Datenbankspeicher getrennt.
 RedERP في|RedERP in|RedERP en|RedERP in|RedERP in
-تشغيل يفهم|Operations that understand|Des opérations adaptées|Operazioni che comprendono|Abläufe passend zu
+نظام يفهم|A system that understands|Un système adapté|Un sistema che comprende|Ein System passend zu
 متطلبات بلدك.|your country's requirements.|aux exigences de votre pays.|i requisiti del tuo paese.|den Anforderungen Ihres Landes.
 ناقش متطلبات شركتك|Discuss your requirements|Discutons de vos besoins|Parliamo delle tue esigenze|Anforderungen besprechen
 البيئة المحلية|Local environment|Environnement local|Ambiente locale|Lokale Umgebung
