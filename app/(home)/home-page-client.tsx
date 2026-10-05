@@ -55,6 +55,7 @@ export default function HomePageClient({
   const router = useRouter();
   const root = useRef<HTMLDivElement>(null);
   const language = initialLanguage;
+
   const [activeModule, setActiveModule] = useState(0);
   const [activeV16, setActiveV16] = useState(0);
   const [menuOpen, setMenuOpen] = useState(false);
