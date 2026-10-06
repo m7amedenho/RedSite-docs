@@ -216,6 +216,7 @@ export function SiteFooter({ t }: { t: NavCopy }) {
           <Link href="/terms-conditions">الشروط والأحكام</Link>
           <Link href="/sla">اتفاقية مستوى الخدمة</Link>
           <Link href="/support">تذاكر الدعم</Link>
+          <Link href="/delete-account-lahza">حذف حساب تطبيق لحظة</Link>
         </div>
         <div className="footer-column">
           <h3>RedERP</h3>

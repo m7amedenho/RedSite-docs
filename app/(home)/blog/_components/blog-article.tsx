@@ -15,7 +15,7 @@ export function articleMetadata(slug: string, language: BlogLanguage): Metadata 
   return {
     title: `${post.title} | ${t("مجلة RedERP")}`,
     description: post.excerpt,
-    keywords: post.slug === "lahza-app" ? post.tags : [...post.tags, "RedERP", "ERPNext"],
+    keywords: post.slug === "lahza-app" || post.slug === "delete-lahza-account" ? post.tags : [...post.tags, "RedERP", "ERPNext"],
     authors: [{ name: founder.name, url: founder.url }],
     alternates: blogAlternates(language, post.slug),
     openGraph: {

@@ -3,11 +3,60 @@ export const policyLinks = [
   { href: "/terms-conditions", labels: ["الشروط والأحكام", "Terms and conditions", "Conditions générales", "Termini e condizioni", "Allgemeine Geschäftsbedingungen"] },
   { href: "/sla", labels: ["اتفاقية مستوى الخدمة", "Service level agreement", "Accord de niveau de service", "Accordo sul livello di servizio", "Service-Level-Vereinbarung"] },
   { href: "/support", labels: ["تذاكر الدعم", "Support tickets", "Tickets d’assistance", "Ticket di assistenza", "Support-Tickets"] },
+  { href: "/delete-account-lahza", labels: ["حذف حساب لحظة", "Delete Lahza Account", "Supprimer le compte Lahza", "Elimina account Lahza", "Lahza-Konto löschen"] },
 ] as const;
 
 type Section = { title: string; text?: string; items?: string[]; ordered?: boolean; note?: string };
 export type Policy = { title: string; description: string; sections: Section[] };
 export const policies: Record<string, Policy> = {
+  "delete-account-lahza": {
+    title: "طلب حذف حساب وبيانات تطبيق لحظة (Lahza)",
+    description: "السياسة الرسمية وإرشادات طلب حذف حساب وبيانات تطبيق لحظة - فواتير ومبيعات للمطور Red Technology خلال 48 ساعة (يومان) ومحو البيانات نهائيًا.",
+    sections: [
+      {
+        title: "بيانات التطبيق والمطور",
+        text: "اسم التطبيق: تطبيق لحظة - فواتير ومبيعات (Lahza) | المطور: Red Technology (م. محمد حامد @m7amedenho) | البريد المعتمد لتلقي طلبات الحذف: m7amedenho@hotmail.com | المنصة: متجر Google Play.",
+      },
+      {
+        title: "شروط التحقق من الهوية وأمان الطلب",
+        text: "لحماية أمان وسرية الحسابات التجارية ومنع أي طلبات حذف غير مصرح بها أو كيدية، تشترط السياسة الأمنية لـ Red Technology إرسال طلب الحذف حصراً من نفس عنوان البريد الإلكتروني المُسجل به الحساب في تطبيق لحظة (Verification by Email Origin).",
+      },
+      {
+        title: "خطوات طلب حذف الحساب",
+        ordered: true,
+        items: [
+          "افتح تطبيق البريد الإلكتروني من نفس الحساب المسجل به في تطبيق لحظة.",
+          "أرسل رسالة إلكترونية إلى البريد الرسمي المعتمد: m7amedenho@hotmail.com.",
+          "اكتب في عنوان الرسالة: «طلب حذف حساب تطبيق لحظة - Lahza Account Deletion».",
+          "اذكر في نص الرسالة البريد المسجل واسم المتجر أو النشاط المسجل في التطبيق لتأكيد الملكية.",
+          "يقوم فريق الدعم الفني بمطابقة الهوية وتنفيذ الحذف الجذري لبيانات الحساب بالكامل خلال يومين عمل (48 ساعة كحد أقصى).",
+        ],
+      },
+      {
+        title: "المدة الزمنية لمعالجة الطلب (خلال يومين)",
+        text: "تستغرق عملية معالجة طلب الحذف والتحقق من صحة البيانات ومحو السجلات من قواعد البيانات وخوادم المصادقة مدة أقصاها يومان عمل (48 ساعة) من تاريخ استلام الرسالة، ويصلك إشعار بريدي بتأكيد الإتمام.",
+      },
+      {
+        title: "أنواع البيانات التي يتم حذفها نهائياً",
+        items: [
+          "بيانات تسجيل الدخول وتوثيق الحساب (البريد الإلكتروني، كلمات المرور المشفرة، ومعرفات المصادقة Auth Tokens).",
+          "المعلومات الشخصية والملف التعريفي (الاسم، رقم الهاتف، واسم المنشأة).",
+          "كافة سجلات الفواتير والمبيعات وعروض الأسعار وسندات القبض وحركات الصندوق.",
+          "قوائم المخزون والأصناف والمنتجات والأسعار والتصنيفات.",
+          "سجلات وبيانات العملاء والموردين.",
+          "معرفات الأجهزة (Device IDs) ورموز الإشعارات (Push Notification Tokens) وأي معرّفات إعلانية مرتبطة بالحساب.",
+        ],
+      },
+      {
+        title: "سياسة عدم الاحتفاظ بالبيانات",
+        text: "لا يتم الاحتفاظ بأي بيانات شخصية أو تجارية بعد تنفيذ الحذف. يتم تفريغ ومحو كافة السجلات تماماً من الخوادم وقواعد البيانات خلال المدة المحددة (يومان).",
+      },
+      {
+        title: "تحذير حاسم ومحوري: البيانات المحذوفة لا يمكن استرجاعها نهائياً",
+        text: "عملية الحذف في تطبيق لحظة نهائية وتامة ودائمة (Irreversible and Permanent). بمجرد إتمام الحذف ومسح قواعد البيانات، لا يمكن بأي وسيلة تقنية استعادة الحساب أو استرجاع الفواتير السابقة أو السجلات التجارية. يرجى التأكد من استخراج أي تقارير أو بيانات تحتاجها قبل إرسال طلب الحذف.",
+      },
+    ],
+  },
   "privacy-policy": {
     title: "سياسة الخصوصية",
     description: "كيفية جمع واستخدام وحماية بياناتك وبيانات مؤسستك عند استخدام RedERP وRedline ولحظة.",
