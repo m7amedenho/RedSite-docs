@@ -92,3 +92,39 @@
   .delete-blog-promo{flex-direction:column;align-items:flex-start}
   .email-address{font-size:17px;word-break:break-all}
 }
+
+/* Simple Delete Account Page */
+.simple-delete-page{width:100%;padding:48px 16px 80px}
+.simple-delete-card{max-width:640px;margin:0 auto;background:var(--paper,#fff);border:1px solid var(--line);border-radius:16px;padding:36px;box-shadow:0 8px 30px rgba(0,0,0,.04)}
+.simple-delete-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px}
+.simple-back{font-size:13px;color:var(--muted-ink);text-decoration:none;transition:color .2s}
+.simple-back:hover{color:var(--red)}
+.simple-lang-toggle{display:inline-flex;background:var(--surface,#f4f4f5);padding:2px;border-radius:8px;border:1px solid var(--line)}
+.simple-lang-toggle button{padding:4px 12px;background:transparent;border:0;border-radius:6px;font-size:12px;font-weight:500;color:var(--muted-ink);cursor:pointer;font-family:inherit;transition:all .15s}
+.simple-lang-toggle button.active{background:var(--paper,#fff);color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.simple-delete-card h1{font-size:24px;font-weight:700;color:var(--ink);margin:0 0 20px;line-height:1.3}
+.simple-instruction-box{background:var(--surface,#fafafa);border:1px solid var(--line);border-radius:12px;padding:24px;margin-bottom:28px}
+.main-instruction{font-size:16px;line-height:1.7;color:var(--ink);margin:0 0 14px}
+.email-display-wrap{display:inline-flex;align-items:center;flex-wrap:wrap;gap:10px;background:var(--paper,#fff);border:1px solid var(--line);border-radius:8px;padding:8px 14px;margin-bottom:14px}
+.email-highlight{font-size:17px;font-weight:700;color:var(--red,#b21f1a);text-decoration:none}
+.email-highlight:hover{text-decoration:underline}
+.copy-btn{padding:4px 10px;background:var(--surface,#f4f4f5);border:1px solid var(--line);border-radius:6px;font-size:12px;color:var(--ink);cursor:pointer;font-family:inherit;transition:all .15s}
+.copy-btn:hover{background:var(--line)}
+.sub-instruction{font-size:15px;line-height:1.7;color:var(--ink);margin:0 0 14px}
+.subject-badge{display:inline-block;background:rgba(178,31,26,.08);color:var(--red,#b21f1a);font-weight:700;padding:2px 8px;border-radius:5px;font-size:14px}
+.timeframe-note{font-size:13px;color:var(--muted-ink);margin-bottom:20px;font-weight:500}
+.cta-action{margin-top:14px}
+.mail-now-btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;background:var(--red,#b21f1a);color:#fff !important;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none !important;transition:all .2s;box-shadow:0 2px 10px rgba(178,31,26,.2)}
+.mail-now-btn:hover{opacity:.92;transform:translateY(-1px)}
+.simple-terms-footer{border-top:1px solid var(--line);padding-top:20px}
+.simple-terms-footer h4{font-size:12px;font-weight:600;color:var(--muted-ink);margin:0 0 10px;text-transform:uppercase;letter-spacing:.3px}
+.simple-terms-footer ul{padding-inline-start:18px;margin:0}
+.simple-terms-footer li{font-size:12px;line-height:1.75;color:var(--muted-ink);margin-bottom:6px}
+.simple-terms-footer strong{color:var(--ink)}
+
+@media(max-width:540px){
+  .simple-delete-card{padding:22px}
+  .email-highlight{font-size:15px}
+  .mail-now-btn{width:100%;justify-content:center}
+}
+
