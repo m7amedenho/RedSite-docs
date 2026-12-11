@@ -50,3 +50,8 @@
   .footer-bottom>a{width:100%}
 }
 @media(prefers-reduced-motion:reduce){.trust-marquee-track{animation:none}.mobile-nav-collapse{transition:none}}
+
+/* Partner logos: grayscale at rest, full colour on hover or keyboard focus. */
+.trust-slot img{width:auto;max-width:118px;height:46px;object-fit:contain;filter:grayscale(1);opacity:var(--logo-rest-opacity,.85);transition:filter .25s ease,opacity .25s ease}
+.trust-slot:hover img,.trust-slot:focus-within img{filter:none;opacity:1}
+@media(prefers-reduced-motion:reduce){.trust-slot img{transition:none}}
