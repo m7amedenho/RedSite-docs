@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl("/"), changeFrequency: "weekly", priority: 1 },
     ...policyLinks.map((link) => ({ url: absoluteUrl(link.href), changeFrequency: "monthly" as const, priority: 0.4 })),
     { url: absoluteUrl("/team/m7amedenho"), changeFrequency: "monthly", priority: 0.6 },
+    { url: absoluteUrl("/rederp"), changeFrequency: "monthly", priority: 0.9 },
     ...blogLanguages.map((language) => ({ url: absoluteUrl(blogPath(language)), changeFrequency: "weekly" as const, priority: 0.8 })),
     ...Object.keys(markets).map((code) => ({
       url: absoluteUrl(`/${code}`),
