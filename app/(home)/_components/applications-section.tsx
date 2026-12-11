@@ -4,9 +4,13 @@ import logo from "@/app/assests/RedTech.svg";
 import comingSoon from "@/app/assests/coming soon.png";
 import { Localized } from "./localized";
 
-function StoreAvailability() {
+const playStoreUrl = "https://play.google.com/store/apps/details?id=com.redtech.redline&hl=en";
+
+function StoreAvailability({ playStore }: { playStore?: string }) {
   return <div className="red-app-stores">
-    <div className="red-store-image red-store-image-google"><Image src={comingSoon} alt="Google Play — Coming soon" sizes="180px" /></div>
+    {playStore
+      ? <a className="red-store-image red-store-image-google red-store-link" href={playStore} target="_blank" rel="noopener noreferrer"><Image src="/store/google-play-badge.png" alt="Get it on Google Play — Redline" width={564} height={168} sizes="216px" /></a>
+      : <div className="red-store-image red-store-image-google"><Image src={comingSoon} alt="Google Play — Coming soon" sizes="180px" /></div>}
     <div className="red-store-image red-store-image-apple"><Image src={comingSoon} alt="App Store — Coming soon" sizes="180px" /></div>
   </div>;
 }
@@ -29,7 +33,7 @@ export function ApplicationsSection() {
         <p>تطبيق موبايل مبني باستخدام Flutter، متكامل مع RedERP لربط المندوبين بالمخزون والخزينة. يعمل دون اتصال ويزامن البيانات عند عودة الإنترنت حسب إعدادات التشغيل.</p>
         <ul className="red-app-capabilities"><li>متصل بـ RedERP</li><li>Offline-first</li><li>Flutter</li></ul>
         <Link className="red-app-link" href="/blog/redline-sales-representatives">تعرّف على Redline <span aria-hidden="true">←</span></Link>
-        <StoreAvailability/>
+        <StoreAvailability playStore={playStoreUrl}/>
       </article>
     </div>
     <div className="red-apps-connection"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M2 8h30m-5-5 5 5-5 5M34 16H4m5-5-5 5 5 5"/></svg><p>RedERP وRedline يعملان معًا ضمن منظومة أعمال واحدة.</p></div>
