@@ -1,0 +1,342 @@
+/* RedERP sales page — sits inside the home shell tokens (--red, --ink, --paper). */
+
+.sales-page .sales-hero {
+  min-height: min(880px, 100svh);
+  padding: 168px 0 120px;
+}
+
+.sales-page .sales-hero h1 {
+  max-width: 940px;
+}
+
+.sales-page .sales-hero .hero-description {
+  max-width: 730px;
+}
+
+.sales-heading {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 60px;
+  align-items: start;
+  margin-bottom: 56px;
+}
+
+.sales-heading h2 {
+  margin: 0;
+  font-size: clamp(34px, 4vw, 58px);
+  line-height: 1.24;
+  letter-spacing: -.04em;
+  font-weight: 600;
+}
+
+.sales-heading p {
+  max-width: 660px;
+  margin: 18px 0 0;
+  color: var(--muted-ink);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* 01 — three entry paths */
+
+.sales-paths {
+  padding-block: 120px;
+  background: var(--paper);
+}
+
+.sales-path-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+
+.sales-path {
+  display: flex;
+  flex-direction: column;
+  padding: 34px 28px;
+  border: 1px solid #dededb;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.sales-path-code {
+  font: 500 11px/1 sans-serif;
+  letter-spacing: .1em;
+  color: var(--red);
+  direction: ltr;
+}
+
+.sales-path h3 {
+  margin: 16px 0 6px;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -.02em;
+}
+
+.sales-path-sub {
+  margin: 0;
+  color: #8b8b88;
+  font-size: 12px;
+}
+
+.sales-path h4 {
+  margin: 26px 0 12px;
+  color: #9a9c98;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .08em;
+}
+
+.sales-path ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sales-path li {
+  position: relative;
+  margin-bottom: 12px;
+  padding-inline-start: 20px;
+  color: #3c4043;
+  font-size: 13.5px;
+  line-height: 1.9;
+}
+
+.sales-pain li::before {
+  content: '—';
+  position: absolute;
+  inset-inline-start: 0;
+  color: #c25b52;
+}
+
+.sales-fix li::before {
+  content: '✓';
+  position: absolute;
+  inset-inline-start: 0;
+  color: var(--red);
+  font-size: 12px;
+}
+
+.sales-path-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 22px;
+  border-top: 1px solid #e7e7e3;
+  color: var(--red);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* 02 — demo */
+
+.sales-demo {
+  padding-block: 120px;
+  background: #080808;
+  color: #fff;
+}
+
+.sales-demo-inner {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.sales-demo-copy h2 {
+  margin: 22px 0 0;
+  font-size: clamp(34px, 4vw, 56px);
+  line-height: 1.26;
+  font-weight: 500;
+  letter-spacing: -.03em;
+}
+
+.sales-demo-copy p {
+  max-width: 560px;
+  margin: 22px 0 0;
+  color: #b7b7b7;
+  font-size: 16px;
+  line-height: 1.95;
+}
+
+.sales-demo-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 32px;
+}
+
+.sales-page .sales-demo .button {
+  border-radius: 7px;
+  min-height: 52px;
+  padding-inline: 28px;
+}
+
+.sales-demo-ghost {
+  border: 1px solid #77777770;
+  color: #fff;
+}
+
+.sales-demo-panel {
+  padding: 30px 28px;
+  border: 1px solid #ffffff26;
+  border-radius: 14px;
+  background: #131313;
+}
+
+.sales-demo-panel-title {
+  margin: 0 0 6px;
+  color: #9a9a9a;
+  font-size: 12px;
+}
+
+.sales-demo-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 14px;
+  border-bottom: 1px solid #ffffff14;
+}
+
+.sales-demo-row > span {
+  color: #9a9a9a;
+  font-size: 12px;
+}
+
+.sales-demo-row code {
+  direction: ltr;
+  padding: 7px 11px;
+  border-radius: 6px;
+  background: #ffffff14;
+  color: #fff;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 13px;
+}
+
+.sales-demo-note {
+  margin: 18px 0 0;
+  color: #8d8d8d;
+  font-size: 11.5px;
+  line-height: 1.95;
+}
+
+/* 03 — how it starts */
+
+.sales-steps {
+  padding-block: 120px;
+  background: var(--paper);
+}
+
+.sales-step-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid #deded9;
+}
+
+.sales-step {
+  padding: 32px 30px 0;
+  border-inline-start: 1px solid #deded9;
+}
+
+.sales-step:first-child {
+  padding-inline-start: 0;
+  border-inline-start: 0;
+}
+
+.sales-step > span {
+  font: 500 11px/1 sans-serif;
+  letter-spacing: .1em;
+  color: var(--red);
+  direction: ltr;
+}
+
+.sales-step h3 {
+  margin: 18px 0 10px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.sales-step p {
+  margin: 0;
+  color: var(--muted-ink);
+  font-size: 13.5px;
+  line-height: 1.95;
+}
+
+@media (max-width: 1000px) {
+  .sales-path-grid,
+  .sales-step-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sales-demo-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .sales-step {
+    padding: 26px 0;
+    border-inline-start: 0;
+    border-bottom: 1px solid #deded9;
+  }
+
+  .sales-step:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .sales-page .sales-hero {
+    min-height: 100svh;
+    padding: 140px 0 100px;
+  }
+
+  .sales-paths,
+  .sales-steps {
+    padding-block: 78px;
+  }
+
+  .sales-demo {
+    padding-block: 80px;
+  }
+
+  .sales-heading {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-bottom: 34px;
+  }
+
+  .sales-heading h2 {
+    font-size: 32px;
+  }
+
+  .sales-path {
+    padding: 26px 22px;
+  }
+
+  .sales-path h3 {
+    font-size: 24px;
+  }
+
+  .sales-path li {
+    font-size: 13px;
+  }
+
+  .sales-demo-actions {
+    flex-wrap: wrap;
+  }
+
+  .sales-demo-panel {
+    padding: 22px;
+  }
+
+  .sales-demo-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
