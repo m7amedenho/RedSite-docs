@@ -40,6 +40,7 @@ export function SiteHeader({
   onLanguageClose,
   onLanguageSelect,
   onMenuToggle,
+  anchors,
 }: {
   market: MarketConfig;
   t: NavCopy;
@@ -51,6 +52,7 @@ export function SiteHeader({
   onLanguageClose: () => void;
   onLanguageSelect: (language: Language) => void;
   onMenuToggle: () => void;
+  anchors?: { platform?: string; industries?: string; pricing?: string };
 }) {
   const languageMenu = useRef<HTMLDivElement>(null);
   const mobileMenu = useRef<HTMLDivElement>(null);
@@ -93,6 +95,11 @@ export function SiteHeader({
   }, [languageOpen, onLanguageClose]);
   const home =
     language === "ar" ? `/${market.code}` : `/${market.code}/${language}`;
+  const links = {
+    platform: anchors?.platform ?? "/rederp",
+    industries: anchors?.industries ?? `${home}#industries`,
+    pricing: anchors?.pricing ?? `${home}#pricing`,
+  };
   const arabicFlag = <CountryFlag code={market.code} />;
   return (
     <Localized><header className="site-nav">
@@ -101,9 +108,9 @@ export function SiteHeader({
           <Image src={logo} alt="" width={38} height={38} priority />
         </Link>
         <nav className="desktop-nav" aria-label="Main navigation">
-          <Link href={`${home}#platform`}>{t.nav[0]}</Link>
-          <Link href={`${home}#industries`}>{t.nav[1]}</Link>
-          <Link href={`${home}#pricing`}>{t.nav[2]}</Link>
+          <Link href={links.platform}>{t.nav[0]}</Link>
+          <Link href={links.industries}>{t.nav[1]}</Link>
+          <Link href={links.pricing}>{t.nav[2]}</Link>
           <Link href="/blog">{t.blog}</Link>
           <HelpMenu language={language} />
         </nav>
@@ -170,9 +177,9 @@ export function SiteHeader({
       </div>
       <div ref={mobileMenu} className="mobile-nav-collapse" data-open={menuOpen} inert={!menuOpen}>
         <nav className="mobile-nav page-width" onClick={(event) => { if (menuOpen && (event.target as HTMLElement).closest("a")) onMenuToggle(); }}>
-          <Link href={`${home}#platform`}>{t.nav[0]}</Link>
-          <Link href={`${home}#industries`}>{t.nav[1]}</Link>
-          <Link href={`${home}#pricing`}>{t.nav[2]}</Link>
+          <Link href={links.platform}>{t.nav[0]}</Link>
+          <Link href={links.industries}>{t.nav[1]}</Link>
+          <Link href={links.pricing}>{t.nav[2]}</Link>
           <Link href="/blog">{t.blog}</Link>
           <HelpMenu language={language} />
           <div className="mobile-nav-quick"><UsageGuideLink /><Link className="button button-primary" href="#contact">{t.demo}</Link></div>
@@ -251,3 +258,4 @@ export function SiteFooter({ t }: { t: NavCopy }) {
     </footer></Localized>
   );
 }
+
