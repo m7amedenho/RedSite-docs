@@ -5,11 +5,12 @@ import comingSoon from "@/app/assests/coming soon.png";
 import { Localized } from "./localized";
 
 const playStoreUrl = "https://play.google.com/store/apps/details?id=com.redtech.redline&hl=en";
+const lahzaPlayStoreUrl = "https://play.google.com/store/apps/details?id=com.redtech.lahza";
 
-function StoreAvailability({ playStore }: { playStore?: string }) {
+function StoreAvailability({ playStore, appName = "Redline" }: { playStore?: string; appName?: string }) {
   return <div className="red-app-stores">
     {playStore
-      ? <a className="red-store-image red-store-image-google red-store-link" href={playStore} target="_blank" rel="noopener noreferrer"><Image src="/store/google-play-badge.png" alt="Get it on Google Play — Redline" width={564} height={168} sizes="216px" /></a>
+      ? <a className="red-store-image red-store-image-google red-store-link" href={playStore} target="_blank" rel="noopener noreferrer"><Image src="/store/google-play-badge.png" alt={`Get it on Google Play — ${appName}`} width={564} height={168} sizes="216px" /></a>
       : <div className="red-store-image red-store-image-google"><Image src={comingSoon} alt="Google Play — Coming soon" sizes="180px" /></div>}
     <div className="red-store-image red-store-image-apple"><Image src={comingSoon} alt="App Store — Coming soon" sizes="180px" /></div>
   </div>;
@@ -41,7 +42,7 @@ export function ApplicationsSection() {
     <article className="red-app-lahza">
       <div className="red-lahza-brand"><Image src="/product/lahza.png" alt="لحظة" width={240} height={88} sizes="240px"/></div>
       <div className="red-lahza-copy"><span>برنامج حسابات للعمل الميداني</span><h3>لحظة <small dir="ltr">Lahza</small></h3><p>برنامج حسابات متكامل لإدارة المبيعات والمخزون والعملاء أثناء التنقل والتعامل المباشر. تطبيق مستقل عن RedERP وRedline، قريبًا على هاتفك.</p><Link className="red-app-link" href="/blog/lahza-app">تعرّف على تطبيق لحظة <span aria-hidden="true">←</span></Link></div>
-      <StoreAvailability/>
+      <StoreAvailability playStore={lahzaPlayStoreUrl} appName="Lahza"/>
     </article>
   </section></Localized>;
 }
